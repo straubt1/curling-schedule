@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T00:50:49-06:00",
+  "lastUpdated": "2026-11-28T12:36:26-06:00",
   "timezone": "America/Chicago",
   "availability": [
     {
@@ -7,12 +7,8 @@
       "date": "11-28-2026",
       "availability": [
         {
-          "time": "11:30 AM",
-          "sheets": "2+"
-        },
-        {
           "time": "7:00 PM",
-          "sheets": "2+"
+          "sheets": "1"
         },
         {
           "time": "8:30 PM",
@@ -108,6 +104,10 @@
       "availability": [
         {
           "time": "1:00 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "2:30 PM",
           "sheets": "1"
         },
         {
@@ -203,7 +203,40 @@
     {
       "dayName": "Saturday",
       "date": "12-05-2026",
-      "availability": []
+      "availability": [
+        {
+          "time": "11:30 AM",
+          "sheets": "2+"
+        },
+        {
+          "time": "1:00 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "2:30 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "4:00 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "5:30 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "7:00 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "8:30 PM",
+          "sheets": "1"
+        },
+        {
+          "time": "10:00 PM",
+          "sheets": "2+"
+        }
+      ]
     }
   ]
 }
