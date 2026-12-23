@@ -2,11 +2,11 @@
 
 View ice availability at TeeLine: **https://straubt1.github.io/curling-schedule**
 
-Last Update at **12-22-2026 09:00:19 PM**
+Last Update at **12-22-2026 11:12:57 PM**
 
 | Day         | Date        | Times       |
 | ----------- | ----------- | ----------- |
-|Tuesday|12-22-2026|10:00 PM|
+|Tuesday|12-22-2026||
 |Wednesday|12-23-2026|11:30 AM<br>1:00 PM<br>4:00 PM<br>8:30 PM<br>10:00 PM|
 |Thursday|12-24-2026|11:30 AM<br>4:00 PM|
 |Friday|12-25-2026|4:00 PM<br>7:00 PM<br>10:00 PM|
