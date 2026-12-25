@@ -2,7 +2,7 @@
 
 View ice availability at TeeLine: **https://straubt1.github.io/curling-schedule**
 
-Last Update at **12-24-2026 04:23:32 PM**
+Last Update at **12-24-2026 08:51:33 PM**
 
 | Day         | Date        | Times       |
 | ----------- | ----------- | ----------- |
