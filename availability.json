@@ -1,12 +1,7 @@
 {
-  "lastUpdated": "2026-12-26T22:49:07-06:00",
+  "lastUpdated": "2026-12-27T05:37:50-06:00",
   "timezone": "America/Chicago",
   "availability": [
-    {
-      "dayName": "Saturday",
-      "date": "12-26-2026",
-      "availability": []
-    },
     {
       "dayName": "Sunday",
       "date": "12-27-2026",
@@ -180,6 +175,11 @@
           "sheets": "2+"
         }
       ]
+    },
+    {
+      "dayName": "Sunday",
+      "date": "01-03-2027",
+      "availability": []
     }
   ]
 }
