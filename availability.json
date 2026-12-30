@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T07:49:28-06:00",
+  "lastUpdated": "2026-12-30T12:11:40-06:00",
   "timezone": "America/Chicago",
   "availability": [
     {
@@ -7,16 +7,12 @@
       "date": "12-30-2026",
       "availability": [
         {
-          "time": "1:00 PM",
-          "sheets": "1"
-        },
-        {
           "time": "4:00 PM",
           "sheets": "1"
         },
         {
           "time": "7:00 PM",
-          "sheets": "2+"
+          "sheets": "1"
         },
         {
           "time": "8:30 PM",
@@ -96,10 +92,6 @@
       "dayName": "Saturday",
       "date": "01-02-2027",
       "availability": [
-        {
-          "time": "11:30 AM",
-          "sheets": "1"
-        },
         {
           "time": "2:30 PM",
           "sheets": "1"
