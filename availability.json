@@ -1,19 +1,14 @@
 {
-  "lastUpdated": "2026-12-29T23:27:57-06:00",
+  "lastUpdated": "2026-12-30T07:49:28-06:00",
   "timezone": "America/Chicago",
   "availability": [
-    {
-      "dayName": "Tuesday",
-      "date": "12-29-2026",
-      "availability": []
-    },
     {
       "dayName": "Wednesday",
       "date": "12-30-2026",
       "availability": [
         {
           "time": "1:00 PM",
-          "sheets": "2+"
+          "sheets": "1"
         },
         {
           "time": "4:00 PM",
@@ -65,7 +60,7 @@
       "availability": [
         {
           "time": "11:30 AM",
-          "sheets": "2+"
+          "sheets": "1"
         },
         {
           "time": "1:00 PM",
@@ -187,6 +182,44 @@
       "dayName": "Tuesday",
       "date": "01-05-2027",
       "availability": [
+        {
+          "time": "5:30 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "7:00 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "8:30 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "10:00 PM",
+          "sheets": "2+"
+        }
+      ]
+    },
+    {
+      "dayName": "Wednesday",
+      "date": "01-06-2027",
+      "availability": [
+        {
+          "time": "11:30 AM",
+          "sheets": "2+"
+        },
+        {
+          "time": "1:00 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "2:30 PM",
+          "sheets": "2+"
+        },
+        {
+          "time": "4:00 PM",
+          "sheets": "2+"
+        },
         {
           "time": "5:30 PM",
           "sheets": "2+"
