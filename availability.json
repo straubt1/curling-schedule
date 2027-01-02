@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T07:13:27-06:00",
+  "lastUpdated": "2027-01-02T11:13:35-06:00",
   "timezone": "America/Chicago",
   "availability": [
     {
@@ -218,7 +218,7 @@
         },
         {
           "time": "5:30 PM",
-          "sheets": "2+"
+          "sheets": "1"
         },
         {
           "time": "10:00 PM",
